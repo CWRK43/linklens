@@ -1,0 +1,6 @@
+[package]
+name = "linklens-analyzer"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "LinkLens core: offline suspicious-link analysis, pure std, no network"

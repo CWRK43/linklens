@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkLens</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="LinkLens — offline suspicious-link analyzer. Phishing risk score with transparent reasons. Bilingual EN/FA.">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="13" fill="none" stroke="currentColor" stroke-width="5"/><line x1="30" y1="30" x2="42" y2="42" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="20" cy="20" r="4" fill="currentColor"/></svg>
+    <div><h1>LinkLens</h1><p data-i18n="tagline"></p></div>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="lang-en" type="button">EN</button>
+    <button id="lang-fa" type="button">فارسی</button>
+  </div>
+</header>
+<main>
+  <p class="warning" role="note" data-i18n="warning"></p>
+
+  <section class="panel">
+    <label for="input" data-i18n="inputLabel"></label>
+    <textarea id="input" rows="4" dir="auto" data-i18n-ph="inputPh" spellcheck="false"></textarea>
+    <div class="row">
+      <button id="analyze" type="button" class="primary" data-i18n="analyze"></button>
+      <button id="sample" type="button" data-i18n="sample"></button>
+      <button id="clear" type="button" data-i18n="clear"></button>
+      <span id="engine" class="muted"></span>
+    </div>
+    <p id="status" class="muted" role="status"></p>
+  </section>
+
+  <section id="results-wrap" hidden>
+    <div class="row spread">
+      <h2 data-i18n="results"></h2>
+      <div class="row">
+        <button id="export-json" type="button" data-i18n="exportJson"></button>
+        <button id="export-text" type="button" data-i18n="exportText"></button>
+        <button id="copy-report" type="button" data-i18n="copyReport"></button>
+        <button id="print" type="button" data-i18n="printReport"></button>
+      </div>
+    </div>
+    <p class="muted" data-i18n="exportNote"></p>
+    <div id="results"></div>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="whatToDoTitle"></h2>
+    <ul class="tips">
+      <li data-i18n="tip1"></li>
+      <li data-i18n="tip2"></li>
+      <li data-i18n="tip3"></li>
+      <li data-i18n="tip4"></li>
+      <li data-i18n="tip5"></li>
+    </ul>
+  </section>
+
+  <section class="panel" id="history-panel">
+    <h2 data-i18n="historyTitle"></h2>
+    <label class="row">
+      <input id="history-toggle" type="checkbox">
+      <span data-i18n="historyToggle"></span>
+    </label>
+    <p class="muted" data-i18n="historyNote"></p>
+    <div id="history-list"></div>
+    <button id="history-clear" type="button" data-i18n="historyClear" hidden></button>
+  </section>
+</main>
+<footer><p class="muted" data-i18n="footer"></p></footer>
+<script src="analyzer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[package]
+name = "linklens"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "LinkLens — offline suspicious-link analyzer (Tauri)"
+
+[lib]
+name = "linklens_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+linklens-analyzer = { path = "../crates/analyzer" }
