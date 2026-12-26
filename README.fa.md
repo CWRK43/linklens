@@ -1,8 +1,16 @@
+<div align="center">
+
 # LinkLens — لنز لینک
 
-**تحلیل‌گر آفلاین لینک مشکوک با Rust (Tauri): امتیاز فیشینگ با دلیل شفاف. دوزبانه EN/FA.**
+**تحلیل‌گر آفلاین لینک مشکوک — امتیاز خطر فیشینگ با دلیل‌های شفاف. لینک هرگز باز نمی‌شود.**
 
-[English](README.md) · نسخهٔ وب: [cwrk43.github.io/linklens](https://cwrk43.github.io/linklens/) · همهٔ ابزارها: [cwrk43.github.io](https://cwrk43.github.io/)
+![Offline: 100% local](https://img.shields.io/badge/Offline-100%25_local-5ee0c0?style=flat-square&labelColor=0a0f1e) ![Languages: EN / FA](https://img.shields.io/badge/Languages-EN_%2F_FA-ffb454?style=flat-square&labelColor=0a0f1e) ![Built with: Rust + Tauri 2](https://img.shields.io/badge/Built_with-Rust_+_Tauri_2-ff7a59?style=flat-square&labelColor=0a0f1e) ![License: MIT](https://img.shields.io/badge/License-MIT-b9c4e8?style=flat-square&labelColor=0a0f1e) ![Telemetry: none](https://img.shields.io/badge/Telemetry-none-5ee0c0?style=flat-square&labelColor=0a0f1e)
+
+[🌐 نسخهٔ وب](https://cwrk43.github.io/linklens/) · [⬇ ریلیزهای دسکتاپ](https://github.com/CWRK43/linklens/releases) · [🧰 همهٔ ابزارهای CWRK43](https://cwrk43.github.io/) · [English](README.md)
+
+</div>
+
+---
 
 کسی برایتان لینکی فرستاده و مطمئن نیستید؟ آن را در LinkLens بچسبانید — یا کل پیام را — تا لینک را تجزیه کند، **سایت واقعی** مقصد را نشان دهد و امتیاز خطر ۰ تا ۱۰۰ را با هر دلیل و وزنش، به زبان ساده بدهد.
 

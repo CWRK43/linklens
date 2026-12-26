@@ -1,8 +1,16 @@
+<div align="center">
+
 # LinkLens
 
-**Offline suspicious-link analyzer in Rust (Tauri): phishing score with transparent reasons. Bilingual EN/FA.**
+**Offline suspicious-link analyzer — phishing risk score with transparent reasons. The link is never opened.**
 
-[فارسی](README.fa.md) · Web version: [cwrk43.github.io/linklens](https://cwrk43.github.io/linklens/) · All tools: [cwrk43.github.io](https://cwrk43.github.io/)
+![Offline: 100% local](https://img.shields.io/badge/Offline-100%25_local-5ee0c0?style=flat-square&labelColor=0a0f1e) ![Languages: EN / FA](https://img.shields.io/badge/Languages-EN_%2F_FA-ffb454?style=flat-square&labelColor=0a0f1e) ![Built with: Rust + Tauri 2](https://img.shields.io/badge/Built_with-Rust_+_Tauri_2-ff7a59?style=flat-square&labelColor=0a0f1e) ![License: MIT](https://img.shields.io/badge/License-MIT-b9c4e8?style=flat-square&labelColor=0a0f1e) ![Telemetry: none](https://img.shields.io/badge/Telemetry-none-5ee0c0?style=flat-square&labelColor=0a0f1e)
+
+[🌐 Web version](https://cwrk43.github.io/linklens/) · [⬇ Desktop releases](https://github.com/CWRK43/linklens/releases) · [🧰 All CWRK43 tools](https://cwrk43.github.io/) · [فارسی](README.fa.md)
+
+</div>
+
+---
 
 Someone sent you a link and you are not sure about it? Paste it into LinkLens — or paste the whole message — and it breaks the link apart, shows the **real site** it leads to, and gives a risk score from 0 to 100 with every reason and its weight, in plain language.
 

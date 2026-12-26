@@ -10,7 +10,7 @@ for (const file of ["app.js", "analyzer.js", "styles.css"]) {
 }
 const pwaHead = [
   '<link rel="manifest" href="manifest.webmanifest">',
-  '<meta name="theme-color" content="#0f172a">',
+  '<meta name="theme-color" content="#0a0f1e">',
   '<link rel="icon" href="icon-192.png" type="image/png">',
   '<link rel="apple-touch-icon" href="apple-touch-icon.png">',
   '<meta name="description" content="LinkLens — offline suspicious-link analyzer. Phishing risk score with transparent reasons. Bilingual EN/FA.">',

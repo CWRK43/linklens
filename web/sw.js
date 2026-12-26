@@ -1,7 +1,8 @@
 "use strict";
 /* LinkLens service worker: caches only this app's own files, so the
    installed web app works fully offline. It never fetches pasted links. */
-const CACHE = "linklens-v1";
+const CACHE_PREFIX = "linklens-";
+const CACHE = CACHE_PREFIX + "v2";
 const ASSETS = [
   ".", "index.html", "styles.css", "app.js", "analyzer.js",
   "manifest.webmanifest", "icon-192.png", "icon-512.png",
@@ -13,7 +14,7 @@ self.addEventListener("install", (event) => {
 });
 self.addEventListener("activate", (event) => {
   event.waitUntil(caches.keys()
-    .then((keys) => Promise.all(keys.filter((k) => k !== CACHE)
+    .then((keys) => Promise.all(keys.filter((k) => k.startsWith(CACHE_PREFIX) && k !== CACHE)
       .map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
