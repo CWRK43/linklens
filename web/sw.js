@@ -2,7 +2,7 @@
 /* LinkLens service worker: caches only this app's own files, so the
    installed web app works fully offline. It never fetches pasted links. */
 const CACHE_PREFIX = "linklens-";
-const CACHE = CACHE_PREFIX + "v2";
+const CACHE = CACHE_PREFIX + "v3";
 const ASSETS = [
   ".", "index.html", "styles.css", "app.js", "analyzer.js",
   "manifest.webmanifest", "icon-192.png", "icon-512.png",

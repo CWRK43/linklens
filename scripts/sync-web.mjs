@@ -10,6 +10,7 @@ for (const file of ["app.js", "analyzer.js", "styles.css"]) {
 }
 const pwaHead = [
   '<link rel="manifest" href="manifest.webmanifest">',
+  '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data: blob:; connect-src \'self\'; worker-src \'self\'; manifest-src \'self\'; object-src \'none\'; base-uri \'none\'; form-action \'none\'">',
   '<meta name="theme-color" content="#0a0f1e">',
   '<link rel="icon" href="icon-192.png" type="image/png">',
   '<link rel="apple-touch-icon" href="apple-touch-icon.png">',
